@@ -1,0 +1,5 @@
+# Authorized users from the README
+alice
+bob;admin
+carol
+dave;admin
